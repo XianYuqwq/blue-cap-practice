@@ -1,0 +1,7 @@
+*.exe
+/output/
+/.vscode/
+/HANDOFF.md
+/一维前缀和/
+/prefix-sum-2d/32-debug.cpp
+/prefix-sum-2d/32-debug-input.txt
